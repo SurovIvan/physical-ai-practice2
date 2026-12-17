@@ -1,0 +1,52 @@
+[
+  {
+    "experiment": "baseline",
+    "checkpoint": "model_1000.pt",
+    "episodes": 10,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 1373.88134765625,
+    "eval_reward": 1413.85,
+    "training_seconds": 4401
+  },
+  {
+    "experiment": "max_iters_500",
+    "checkpoint": "model_499.pt",
+    "episodes": 10,
+    "grasps": 10,
+    "successes": 8,
+    "mean_reward": 1245.505859375,
+    "eval_reward": 1422.68,
+    "training_seconds": 2254
+  },
+  {
+    "experiment": "box_target_strong",
+    "checkpoint": "model_1000.pt",
+    "episodes": 10,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 1043.9547119140625,
+    "eval_reward": 693.9,
+    "training_seconds": 4426
+  },
+  {
+    "experiment": "qpos_strong",
+    "checkpoint": "model_1000.pt",
+    "episodes": 10,
+    "grasps": 0,
+    "successes": 0,
+    "mean_reward": 4538.12353515625,
+    "eval_reward": 106.78,
+    "training_seconds": 3756
+  },
+  {
+    "experiment": "box_target_weak",
+    "checkpoint": "model_1000.pt",
+    "episodes": 10,
+    "grasps": 10,
+    "successes": 10,
+    "mean_reward": 972.8754272460938,
+    "eval_reward": 1479.01,
+    "training_seconds": 4460
+  }
+]
